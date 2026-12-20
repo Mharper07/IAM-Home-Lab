@@ -17,18 +17,25 @@ Implemented the following:
 - Installed and configured Active Directory Domain Services (AD DS).
 - Created a domain environment (`lab.example.com`).
   ![Domain Environment](Screenshots/01-active-directory-structure.png)
+  
 - Designed an Organizational Unit (OU) structure for HR, IT, Finance, and Clinical departments.
   ![Organizational Units](Screenshots/02-organizational-units.png)
+  
 - Created and managed employee accounts using Active Directory Users and Computers.
   ![IT Employees](Screenshots/03-it-employees.png)
+  
 - Created departmental security groups to implement Role-Based Access Control (RBAC).
   ![Security Groups For Each Department](Screenshots/06-security-groups.png)
+  
 - Assigned group-based permissions to departmental folders.
   ![Permissions for HR Department](Screenshots/05-hr-folder-permissions.png)
+  
 - Practiced user provisioning and deprovisioning.
   ![User Deprovisioning](Screenshots/08-disabled-account.png)
+  
 - Used PowerShell to create user accounts, manage group memberships, retrieve account information, and perform password administration.
   ![Creating Account Using PowerShell](Screenshots/09-tina-user-provisioning.png)
+  
   - Verifying that account is shown in Active Directory Users and Computers.
     ![HR Group Members](Screenshots/04-hr-group-members.png)
 
@@ -59,6 +66,5 @@ Implemented the following:
 - NTFS Permissions
 - Role-Based Access Control (RBAC)
 
-## Project Status
 
-In Progress – Additional IAM exercises, PowerShell automation, access reviews, and Microsoft Entra ID configurations will be added as the lab develops.
+
