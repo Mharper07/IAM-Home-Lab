@@ -83,7 +83,7 @@ I expanded my Active Directory lab by simulating common IAM administration tasks
 - Reset an employee's Active Directory password using PowerShell.
 - Configured the account to require a password change at the next logon.
 - Verified the password-change requirement using the `pwdLastSet` attribute.
-  ![Password Administration](Screenshots/02-password-administration.png)
+  ![Password Administration](Screenshots/IAM2/02-password-administration.png)
   
 
 **2. Department Transfer**
@@ -92,7 +92,7 @@ I expanded my Active Directory lab by simulating common IAM administration tasks
 - Removed the employee from `SG_HR` and added them to `SG_Finance`.
 - Updated the employee's Department attribute.
 - Verified the updated account information and group memberships.
-  ![Department Tranfer](Screenshots/01-Department-Transer.png)
+  ![Department Tranfer](Screenshots/IAM2/01-Department-Transer.png)
   
 
 **3. Security Group Membership & Access Reviews**
@@ -100,15 +100,15 @@ I expanded my Active Directory lab by simulating common IAM administration tasks
 - Reviewed employee membership across the four departmental groups.
 - Verified that the transferred employee no longer belonged to the previous departmental group.
 - Generated a consolidated security group membership report using `Get-ADGroupMember`, `ForEach-Object`, and `Select-Object`.
-![Security Group Members](Screenshots/03-Security-group-membership.png)
+![Security Group Members](Screenshots/IAM2/04-powershell-access-review.png)
 
 **4. Account Auditing & Deprovisioning**
 - Retrieved employee account information and enabled/disabled status.
-![Account Auditing](Screenshots/05-kellys-account-audting.png)
+![Account Auditing](Screenshots/IAM2/05-kellys-account-auditing.png)
   
 - Used PowerShell to inspect the `LastLogonDate` attribute and explore account activity auditing.
 - Practiced identifying accounts within a specific OU search scope.
-![Security Group Members](Screenshots/03-Security-group-membership.png)
+![Security Group Members](Screenshots/IAM2/03-Security-group-membership.png)
 
 ### What Broke & The Fix
 
