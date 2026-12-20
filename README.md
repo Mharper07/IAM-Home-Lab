@@ -87,12 +87,12 @@ I expanded my Active Directory lab by simulating common IAM administration tasks
   
 
 **2. Department Transfer**
-- Simulated an employee transfer from Human Resources to Finance.
+- Simulated an employee transfer (Beyonce Knowles) from Human Resources to Finance.
 - Moved the employee account from the HR OU to the Finance OU.
 - Removed the employee from `SG_HR` and added them to `SG_Finance`.
 - Updated the employee's Department attribute.
 - Verified the updated account information and group memberships.
-  ![Department Tranfer](Screenshots/IAM2/01-Department-Transer.png)
+  ![Department Tranfer](Screenshots/IAM2/01-Department-Transfer.png)
   
 
 **3. Security Group Membership & Access Reviews**
